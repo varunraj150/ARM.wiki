@@ -11,9 +11,20 @@
 * If it finds the address in the cache, it uses the data in the cache, rather than performing an access to main memory.
 * This significantly increases the potential performance of the system, by reducing the effect of slow external memory access times. 
 * It also reduces the power consumption of the system, by avoiding the need to drive external signals.
+<br />
 
 ## A Basic Cache Arrangement
+* The Cortex-A53 and Cortex-A57 processors are normally implemented with two or more levels of cache, that is a **small L1 Instruction and Data cache and a larger, unified L2 cache which is shared between multiple cores in a cluster**.
+* Additionally, there can be an **external L3 cache as an external hardware block, shared between clusters**.
 ![image](https://github.com/varunraj150/ARM/assets/28842467/dc771278-61fc-4dfd-9580-a21de2e39f46)
+* The initial access that provided the data to the cache is no faster than normal. 
+* It is any subsequent accesses to the cached values that are faster, and it is from this that the performance increase derives. 
+* The core hardware checks all instruction fetches and data reads or writes in the cache, although you must mark some parts of memory, such as those containing peripheral devices, for example, as non-cacheable. Because the cache holds only a subset of main memory, you require a way to determine quickly whether the address you are looking for is in the cache.
+
+### Cache Coherence
+* Occasionally, data and instructions in the cache and data in external memory might not be the same; this is because the processor can update the cache contents, which have not yet been written back to main memory(DDR). 
+* Alternatively, an agent might update main memory after a core has taken its own copy. This is a problem with coherency, which is described in . This can be a particular problem when you have multiple cores or memory agents such as an external DMA controller.
+
 
 ### Reference
 1. https://developer.arm.com/documentation/den0024/a/Caches
