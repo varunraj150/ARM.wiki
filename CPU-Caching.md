@@ -6,3 +6,4 @@
 
 ### Reference
 1. https://developer.arm.com/documentation/den0024/a/Caches
+2. https://courses.cs.washington.edu/courses/cse378/09au/lectures/cse378au09-19.pdf  
