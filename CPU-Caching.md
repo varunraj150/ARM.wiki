@@ -10,7 +10,7 @@
 * Whenever the core reads or writes a particular address, it first looks for it in the cache. 
 * If it finds the address in the cache, it uses the data in the cache, rather than performing an access to main memory.
 * This significantly increases the potential performance of the system, by reducing the effect of slow external memory access times. 
-** It also reduces the power consumption of the system, by avoiding the need to drive external signals.
+* It also reduces the power consumption of the system, by avoiding the need to drive external signals.
 
 
 ### Reference
