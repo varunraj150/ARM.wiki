@@ -1,7 +1,4 @@
-Here is a simple footnote[^1].
+### Reference. 
 
-A footnote can also have multiple lines[^2].
-
-[^1]: My reference.  
-[^2]: [T[o add line breaks within a footnote, prefix new lines with 2 spaces.
-  This is a second line.](https://developer.arm.com/documentation/den0024/a/Caches)](https://developer.arm.com/documentation/den0024/a/Caches)  
+[^1]: https://developer.arm.com/documentation/den0024/a/Caches  
+[^2]: https://developer.arm.com/documentation/den0024/a/Caches
