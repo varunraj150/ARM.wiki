@@ -13,7 +13,7 @@
 * It also reduces the power consumption of the system, by avoiding the need to drive external signals.
 
 ## A Basic Cache Arrangement
-![](https://documentation-service.arm.com/static/5fbd26f271eff94ef49c7008?token=)
+![image](https://github.com/varunraj150/ARM/assets/28842467/dc771278-61fc-4dfd-9580-a21de2e39f46)
 
 ### Reference
 1. https://developer.arm.com/documentation/den0024/a/Caches
