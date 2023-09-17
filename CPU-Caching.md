@@ -2,6 +2,7 @@
 ## Need for Caching
 * When the ARM architecture was first developed, the clock speed of the processor and the access speeds of memory were broadly similar
 * Processor cores today are much more complicated and can be clocked orders of magnitude faster. However, the frequency of external buses and of memory devices has not scaled to the same extent
+
 <br />
  
 ## What is Cache ?
@@ -11,6 +12,7 @@
 * If it finds the address in the cache, it uses the data in the cache, rather than performing an access to main memory.
 * This significantly increases the potential performance of the system, by reducing the effect of slow external memory access times. 
 * It also reduces the power consumption of the system, by avoiding the need to drive external signals.
+
 <br />
 
 ## A Basic Cache Arrangement
@@ -20,6 +22,8 @@
 * The initial access that provided the data to the cache is no faster than normal. 
 * It is any subsequent accesses to the cached values that are faster, and it is from this that the performance increase derives. 
 * The core hardware checks all instruction fetches and data reads or writes in the cache, although you must mark some parts of memory, such as those containing peripheral devices, for example, as non-cacheable. Because the cache holds only a subset of main memory, you require a way to determine quickly whether the address you are looking for is in the cache.
+
+<br />
 
 ### Cache Coherence
 * Occasionally, data and instructions in the cache and data in external memory might not be the same; this is because the processor can update the cache contents, which have not yet been written back to main memory(DDR). 
