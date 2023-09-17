@@ -12,6 +12,8 @@
 * This significantly increases the potential performance of the system, by reducing the effect of slow external memory access times. 
 * It also reduces the power consumption of the system, by avoiding the need to drive external signals.
 
+## A Basic Cache Arrangement
+![](https://documentation-service.arm.com/static/5fbd26f271eff94ef49c7008?token=)
 
 ### Reference
 1. https://developer.arm.com/documentation/den0024/a/Caches
