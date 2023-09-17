@@ -1,11 +1,11 @@
 
-## Need for Caching:
+## Need for Caching
 * When the ARM architecture was first developed, the clock speed of the processor and the access speeds of memory were broadly similar
 * Processor cores today are much more complicated and can be clocked orders of magnitude faster. However, the frequency of external buses and of memory devices has not scaled to the same extent
   
   
   
-## What is Cache
+## What is Cache ?
 * A cache is a small, fast block of memory that sits between the core and main memory. It holds copies of items in main memory.
 * Accesses to the cache memory occur significantly faster than those to main memory.
 * Whenever the core reads or writes a particular address, it first looks for it in the cache. 
