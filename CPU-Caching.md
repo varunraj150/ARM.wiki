@@ -30,7 +30,7 @@
 * Alternatively, an agent might update main memory after a core has taken its own copy. This is a problem with coherency, which is described in . This can be a particular problem when you have multiple cores or memory agents such as an external DMA controller.
 
 
-### Reference
+## Reference
 1. https://developer.arm.com/documentation/den0024/a/Caches
 2. https://courses.cs.washington.edu/courses/cse378/09au/lectures/cse378au09-19.pdf  
 3. www.vlsiip.com/cache/cache_0003.html  
