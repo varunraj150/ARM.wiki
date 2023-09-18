@@ -37,12 +37,15 @@
 > Cache thrash is caused by an ongoing computer activity that fails to progress due to excessive use of resources or conflicts in the caching system
 * Improving program execution speed and giving more deterministic execution. It comes at the cost of increased hardware complexity and a slight increase in power, because multiple tags are compared on each cycle.
 
-<br />
-
 ### Direct-Mapped Cache
 A direct-mapped cache is a simple solution, but there is a design cost inherent in having
-a single location available to store a value from main memory. Direct-mapped caches are
-subject to _high levels of thrashing_
+a single location available to store a value from main memory. Direct-mapped caches are subject to *high levels of thrashing*
+>  thrashing—a software battle for the same location in cache memory.
+The result of thrashing is the repeated loading and eviction of a cache line. The loading and
+eviction result from program elements being placed in main memory at addresses that map
+to the same cache line in cache memory
+![image](https://github.com/varunraj150/ARM/assets/28842467/4c5b8757-1ca2-44ac-b3e5-8fd2c2385058)
+
 
 
 
