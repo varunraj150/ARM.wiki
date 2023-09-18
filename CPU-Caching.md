@@ -1,11 +1,11 @@
 
-## Need for Caching
+## 1. Need for Caching
 * When the ARM architecture was first developed, the clock speed of the processor and the access speeds of memory were broadly similar
 * Processor cores today are much more complicated and can be clocked orders of magnitude faster. However, the frequency of external buses and of memory devices has not scaled to the same extent
 
 <br />
  
-## What is Cache ?
+## 2. What is Cache ?
 * A cache is a small, fast block of memory that sits between the core and main memory. It holds copies of items in main memory.
 * Accesses to the cache memory occur significantly faster than those to main memory.
 * Whenever the core reads or writes a particular address, it first looks for it in the cache. 
@@ -15,7 +15,7 @@
 
 <br />
 
-## A Basic Cache Arrangement
+## 3. A Basic Cache Arrangement
 * The Cortex-A53 and Cortex-A57 processors are normally implemented with two or more levels of cache, that is a **small L1 Instruction and Data cache and a larger, unified L2 cache which is shared between multiple cores in a cluster**.
 * Additionally, there can be an **external L3 cache as an external hardware block, shared between clusters**.
 ![image](https://github.com/varunraj150/ARM/assets/28842467/dc771278-61fc-4dfd-9580-a21de2e39f46)
@@ -25,19 +25,21 @@
 
 <br />
 
-### Cache Coherence
+### 4. Cache Coherence
 * Occasionally, data and instructions in the cache and data in external memory might not be the same; this is because the processor can update the cache contents, which have not yet been written back to main memory(DDR). 
 * Alternatively, an agent might update main memory after a core has taken its own copy. This is a problem with coherency, which is described in . This can be a particular problem when you have multiple cores or memory agents such as an external DMA controller.
 
 <br />
 
-## CPU Cache Implementation Details
+## 5. CPU Cache Implementation Details
 * The main caches of **ARM cores** are always implemented using a **set of associative caches**
 * This significantly reduces the likelihood of the **cache thrashing** seen with **direct mapped caches**
 > Cache thrash is caused by an ongoing computer activity that fails to progress due to excessive use of resources or conflicts in the caching system
 * Improving program execution speed and giving more deterministic execution. It comes at the cost of increased hardware complexity and a slight increase in power, because multiple tags are compared on each cycle.
 
-### Direct-Mapped Cache
+<br />
+
+### 5.1 Direct-Mapped Cache
 A direct-mapped cache is a simple solution, but there is a design cost inherent in having
 a single location available to store a value from main memory. Direct-mapped caches are subject to *high levels of thrashing*
 >  thrashing—a software battle for the same location in cache memory.
@@ -64,7 +66,6 @@ tag + index = block address
 Diagram of a direct mapped cache (here main memory address is of 32 bits and it gives a data chunk of 32 bits at a time):
 
 ![image](https://github.com/varunraj150/ARM/assets/28842467/55419e40-e5e8-49e9-87ad-4fcbaf6c2dc4)
-
 
 
 If a miss occur CPU bring the block from the main memory to the cache, if there is no free block in the corresponding set it replaces a block and put the new one. CPU uses different replacement policies to decide which block is to replace. The disadvantage of the direct mapped cache is that it is easy to build, but suffer the most from thrashing due to the 'conflict misses' giving more miss penalty.
