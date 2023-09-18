@@ -55,9 +55,7 @@ Block identification: let the main memory contains n blocks(which require log2(n
 
 The memory address is divided into 3 parts- tag(most MSB), index, block offset(most LSB) in order to do the cache mapping.
 
-![directmapped1](https://github.com/varunraj150/ARM/assets/28842467/4f085d6b-7f35-43e7-bfc3-d9960bed6de9)
-
-
+![image](https://github.com/varunraj150/ARM/assets/28842467/80f40f59-1b97-41fe-a55b-51aefcbf7ee1)
 
 Select set using index, block from set using tag.
 Select location from block using block offset.
@@ -65,7 +63,8 @@ tag + index = block address
 
 Diagram of a direct mapped cache (here main memory address is of 32 bits and it gives a data chunk of 32 bits at a time):
 
-![directmapped](https://github.com/varunraj150/ARM/assets/28842467/f3894423-bb72-4ed2-83ff-0632556ef9e9)
+![image](https://github.com/varunraj150/ARM/assets/28842467/55419e40-e5e8-49e9-87ad-4fcbaf6c2dc4)
+
 
 
 If a miss occur CPU bring the block from the main memory to the cache, if there is no free block in the corresponding set it replaces a block and put the new one. CPU uses different replacement policies to decide which block is to replace. The disadvantage of the direct mapped cache is that it is easy to build, but suffer the most from thrashing due to the 'conflict misses' giving more miss penalty.
@@ -73,8 +72,7 @@ Design issues:
 
 Bellow is a simple cache which holds 1024 words or 4KB, memory address is 32 bits. The tag from the cache is compared against the most significant bits of the address to determine whether the entry in the cache corresponds to the requested address as the cache has 210 or 1024 words and a block size of one word, 10 bits are used to index the cache, leaving 32-10-2=20 bits to be compared against the tag. If the tag and the most significant 20 bits of the address are equal and the valid bit is on then the request hits in the cache otherwise miss occurs. No replacement policy has been implemented in the circuit.
 
-![dmc5](https://github.com/varunraj150/ARM/assets/28842467/b0f79589-5f3f-4630-a8e2-e4e8616b5f7d)
-
+![image](https://github.com/varunraj150/ARM/assets/28842467/0535caeb-bce0-443a-9aed-d536ed286130)
 
 
 
