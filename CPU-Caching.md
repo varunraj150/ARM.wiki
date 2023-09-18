@@ -25,7 +25,7 @@
 
 <br />
 
-### 4. Cache Coherence
+### 3.1 Cache Coherence
 * Occasionally, data and instructions in the cache and data in external memory might not be the same; this is because the processor can update the cache contents, which have not yet been written back to main memory(DDR). 
 * Alternatively, an agent might update main memory after a core has taken its own copy. This is a problem with coherency, which is described in . This can be a particular problem when you have multiple cores or memory agents such as an external DMA controller.
 
