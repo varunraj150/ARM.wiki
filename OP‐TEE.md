@@ -16,6 +16,7 @@ $ mkdir -p optee-project
 $ cd optee-project
 $ repo init -u https://github.com/OP-TEE/manifest.git -m qemu_v8.xml
 $ repo sync -j4 --no-clone-bundle
+$ cd build
 $ make toolchains
 $ make run
 ```
