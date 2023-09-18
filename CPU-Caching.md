@@ -76,14 +76,14 @@ Bellow is a simple cache which holds 1024 words or 4KB, memory address is 32 bit
 
 ![image](https://github.com/varunraj150/ARM/assets/28842467/0535caeb-bce0-443a-9aed-d536ed286130)  
   
-*** 4.1.2 Disadvantage of direct mapping
+### 4.1.2 Disadvantage of direct mapping
 * The direct-mapped cache is easy: indices and offsets can be computed with bit operators, because each memory address belongs in exactly one block.
 * However, this isn’t really flexible. If a program uses addresses 2, 6, 2, 6, 2, ..., then each access will result in a cache miss and a load into cache block 2
 * This cache has four blocks, but direct mapping might not let us use all of them This can result in more misses than we might like
 
 <br />
 
-*** 4.2
+### 4.2
 A fully associative cache permits data to be stored in any cache block, instead of forcing each memory address into one particular block
 * When data is fetched from memory, it can be placed in any unused block of the cache
 * This way we’ll never have a conflict between two or more memory addresses which map to a single cache block
