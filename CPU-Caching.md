@@ -89,5 +89,5 @@ Bellow is a simple cache which holds 1024 words or 4KB, memory address is 32 bit
 <br />
 
 # Videos
-1. https://www.youtube.com/watch?v=V_QS1HzJ8Bc&t=357s  
+1. (Direct Memory Mapping to Cache)[https://www.youtube.com/watch?v=V_QS1HzJ8Bc&t=357s]  
 
