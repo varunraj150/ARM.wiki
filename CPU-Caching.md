@@ -31,7 +31,7 @@
 
 <br />
 
-## 5. CPU Cache Implementation Details
+## 4. CPU Cache Implementation Details
 * The main caches of **ARM cores** are always implemented using a **set of associative caches**
 * This significantly reduces the likelihood of the **cache thrashing** seen with **direct mapped caches**
 > Cache thrash is caused by an ongoing computer activity that fails to progress due to excessive use of resources or conflicts in the caching system
@@ -39,7 +39,7 @@
 
 <br />
 
-### 5.1 Direct-Mapped Cache
+### 4.1 Direct-Mapped Cache
 A direct-mapped cache is a simple solution, but there is a design cost inherent in having
 a single location available to store a value from main memory. Direct-mapped caches are subject to *high levels of thrashing*
 >  thrashing—a software battle for the same location in cache memory.
