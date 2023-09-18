@@ -39,12 +39,11 @@
 
 <br />
 
-### Set-Associative Cache 
-It would be possible to implement a cache where each cache line can hold a copy of any memory location. This is called a fully associative cache. To access a cache line the processor core would have to compare the tags of each and every cache line with the tag for the requested address. The tag would be comprised of the entire part of the address which is not the offset into the cache line (that means, S in the figure on Section 3.2 is zero). 
+### Direct-Mapped Cache
+A direct-mapped cache is a simple solution, but there is a design cost inherent in having
+a single location available to store a value from main memory. Direct-mapped caches are
+subject to _high levels of thrashing_
 
-There are caches which are implemented like this but, by looking at the numbers for an L2 in use today, will show that this is impractical. Given a 4MB cache with 64B cache lines the cache would have 65,536 entries. To achieve adequate performance the cache logic would have to be able to pick from all these entries the one matching a given tag in just a few cycles. The effort to implement this would be enormous. 
-
-![cpumemory 70](https://github.com/varunraj150/ARM/assets/28842467/b602a665-7de7-4cd8-9d62-658b7139731d)
 
 
 ## Reference
