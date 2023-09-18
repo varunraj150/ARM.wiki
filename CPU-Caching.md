@@ -76,10 +76,10 @@ Bellow is a simple cache which holds 1024 words or 4KB, memory address is 32 bit
 
 ![image](https://github.com/varunraj150/ARM/assets/28842467/0535caeb-bce0-443a-9aed-d536ed286130)
 
-| Direct-mapping | Associative Mapping | Set-Associative Mapping |
-| --- | --- | --- |
-| * Simplest type of mapping <br /> * Fast as only tag field matching is required while searching for a word. <br /> *It is comparatively less expensive than associative mapping. | List all new or modified files |
-| git diff | Show file differences that haven't been staged |
+| | Direct-mapping | Associative Mapping | Set-Associative Mapping |
+| --- | --- | --- | --- |
+| Advantages | 1. Simplest type of mapping <br /> 2. Fast as only tag field matching is required while searching for a word. <br /> 3. It is comparatively less expensive than associative mapping. | 1. It is fast. <br /> 2. Easy to implement | 1. It gives better performance than the direct and associative mapping techniques. |
+| Disadvantages | 1. It gives low performance because of the replacement for data-tag value. | 1. Expensive because it needs to store address along with the data. | 1. It is most expensive as with the increase in set size cost also increases.
 
 
 <br />
