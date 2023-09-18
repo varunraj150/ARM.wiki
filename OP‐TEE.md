@@ -1,6 +1,6 @@
 # Build and run OP-TEE using QEMU for Armv8-A
 
-`
+`  
 $ sudo dpkg --add-architecture i386
 $ sudo apt-get update
 
