@@ -42,7 +42,7 @@
 ### 4.1 Direct-Mapped Cache
 A direct-mapped cache is a simple solution, but there is a design cost inherent in having
 a single location available to store a value from main memory. Direct-mapped caches are subject to *high levels of thrashing*
-> [!NOTE]
+> [!IMPORTANT]
 >  thrashing—a software battle for the same location in cache memory.
 The result of thrashing is the repeated loading and eviction of a cache line. The loading and
 eviction result from program elements being placed in main memory at addresses that map
