@@ -33,12 +33,24 @@
 
 ## CPU Cache Implementation Details
 * The main caches of **ARM cores** are always implemented using a **set of associative caches**
-* This significantly reduces the likelihood of the cache **thrashing** seen with **direct mapped caches**
+* This significantly reduces the likelihood of the **cache thrashing** seen with **direct mapped caches**
 > Cache thrash is caused by an ongoing computer activity that fails to progress due to excessive use of resources or conflicts in the caching system
+* Improving program execution speed and giving more deterministic execution. It comes at the cost of increased hardware complexity and a slight increase in power, because multiple tags are compared on each cycle.
+
+<br />
+
+### Set-Associative Cache 
+It would be possible to implement a cache where each cache line can hold a copy of any memory location. This is called a fully associative cache. To access a cache line the processor core would have to compare the tags of each and every cache line with the tag for the requested address. The tag would be comprised of the entire part of the address which is not the offset into the cache line (that means, S in the figure on Section 3.2 is zero). 
+
+There are caches which are implemented like this but, by looking at the numbers for an L2 in use today, will show that this is impractical. Given a 4MB cache with 64B cache lines the cache would have 65,536 entries. To achieve adequate performance the cache logic would have to be able to pick from all these entries the one matching a given tag in just a few cycles. The effort to implement this would be enormous. 
+
+![cpumemory 70](https://github.com/varunraj150/ARM/assets/28842467/b602a665-7de7-4cd8-9d62-658b7139731d)
+
 
 ## Reference
-1. https://developer.arm.com/documentation/den0024/a/Caches
+1. https://developer.arm.com/documentation/den0024/a/Caches  
 2. https://courses.cs.washington.edu/courses/cse378/09au/lectures/cse378au09-19.pdf  
 3. www.vlsiip.com/cache/cache_0003.html  
 4. https://www.rfwireless-world.com/Tutorials/ARM-tutorial-P6.html  
+5. https://lwn.net/Articles/252125/  
 
