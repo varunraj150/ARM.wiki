@@ -39,7 +39,7 @@
 
 <br />
 
-### 4.1 Direct-Mapped Cache
+### 4.1.1 Direct-Mapped Cache
 A direct-mapped cache is a simple solution, but there is a design cost inherent in having
 a single location available to store a value from main memory. Direct-mapped caches are subject to *high levels of thrashing*
 > [!IMPORTANT]
@@ -75,6 +75,26 @@ Design issues:
 Bellow is a simple cache which holds 1024 words or 4KB, memory address is 32 bits. The tag from the cache is compared against the most significant bits of the address to determine whether the entry in the cache corresponds to the requested address as the cache has 210 or 1024 words and a block size of one word, 10 bits are used to index the cache, leaving 32-10-2=20 bits to be compared against the tag. If the tag and the most significant 20 bits of the address are equal and the valid bit is on then the request hits in the cache otherwise miss occurs. No replacement policy has been implemented in the circuit.
 
 ![image](https://github.com/varunraj150/ARM/assets/28842467/0535caeb-bce0-443a-9aed-d536ed286130)
+
+*** 4.1.2 Disadvantage of direct mapping
+* The direct-mapped cache is easy: indices and offsets can be computed with bit operators, because each memory address belongs in exactly one block.
+* However, this isn’t really flexible. If a program uses addresses 2, 6, 2, 6, 2, ..., then each access will result in a cache miss and a load into cache block 2
+* This cache has four blocks, but direct mapping might not let us use all of them This can result in more misses than we might like
+
+<br />
+
+*** 4.2
+A fully associative cache permits data to be stored in any cache block, instead of forcing each memory address into one particular block
+* When data is fetched from memory, it can be placed in any unused block of the cache
+* This way we’ll never have a conflict between two or more memory addresses which map to a single cache block
+In the previous example, we might put memory address
+2 in cache block 2, and address 6 in block 3. Then
+subsequent repeated accesses to 2 and 6 would all
+be hits instead of misses
+If all the blocks are already in use, it’s usually best to
+replace the least recently used one, assuming that if
+it hasn’t been used it in a while, it won’t be needed
+again anytime soon
 
 | | Direct-mapping | Associative Mapping | Set-Associative Mapping |
 | --- | --- | --- | --- |
