@@ -42,6 +42,7 @@
 ### 4.1 Direct-Mapped Cache
 A direct-mapped cache is a simple solution, but there is a design cost inherent in having
 a single location available to store a value from main memory. Direct-mapped caches are subject to *high levels of thrashing*
+> [!NOTE]
 >  thrashing—a software battle for the same location in cache memory.
 The result of thrashing is the repeated loading and eviction of a cache line. The loading and
 eviction result from program elements being placed in main memory at addresses that map
@@ -89,5 +90,5 @@ Bellow is a simple cache which holds 1024 words or 4KB, memory address is 32 bit
 <br />
 
 # Videos
-1. (Direct Memory Mapping to Cache)[https://www.youtube.com/watch?v=V_QS1HzJ8Bc&t=357s]  
+1. (Direct Memory Mapping to Cache) [https://www.youtube.com/watch?v=V_QS1HzJ8Bc&t=357s]  
 
